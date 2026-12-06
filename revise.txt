@@ -1,0 +1,8 @@
+every website is a document with tags wrapped around everything. browser readss those texts
+and turn them into an interface we se
+webscraping is reading tht document yourself programmatically. 
+python two liabraries --- requests tht fetches the webpagewithout visual fluff 
+                          beautiful soup takes the webpage nd navigate through it  
+
+                          install thm using pip 
+                          and import them in the file
