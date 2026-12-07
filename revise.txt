@@ -6,3 +6,19 @@ python two liabraries --- requests tht fetches the webpagewithout visual fluff
 
                           install thm using pip 
                           and import them in the file
+
+                          pagination
+                          javascript rendring
+                          ip blocking
+ crawler involves a utomatically browsing  the web based on specific query                     
+tools- like spider helps data gather automatically
+search engine indexing like google use web crawler to index website
+seo audits can crwalwebsite nd look for outdated  and broken links 
+content aggregation like news reports use it
+
+eg. web scarripng uses - price monitoring
+brand management - gather coustomer reviews and brand mentions look for copyright infringement anduse the info to improve ur online presence
+building ai models- extract high quality data 
+
+web crawling - finds all the websites with specific info nd extract the links of these websites
+web scrapping- gather specific datafrom the page lol
